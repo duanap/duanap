@@ -31,6 +31,9 @@
 |---|---|---|
 | **地产物语 · Polytour** | 多人联机地产策略桌游，支持地产经营与组队对抗 | [开始游戏](https://play.duanap.cn) |
 | **红心大战 · Hearts** | 四人联机纸牌游戏，支持好友对战与 AI 补位 | [开始游戏](https://hearts.duanap.cn) |
+| **保山幺子分 · BSYaozifen** | 保山地方扑克的四人在线对局游戏，支持好友开房和 AI 补位 | [开始游戏](https://bsyzf.duanap.cn) |
+| **角斗士棋 · Mosaic** | 一款支持 2～4 人的方块占地策略游戏，包含同屏对战和在线房间 | [开始游戏](https://djq.duanap.cn) |
+| **炸飞机 · Plane** | 一个 10×10 棋盘的坐标推理对战游戏。 | [开始游戏](https://plane.duanap.cn) |
 | **飞行棋 · FlyChess** | 经典飞行棋，支持多人竞速、组队对战与 AI 练习 | [开始游戏](https://fxq.duanap.cn) |
 
 ### ☁️ 云服务与 Web 应用
