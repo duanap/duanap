@@ -34,6 +34,7 @@
 | **保山幺子分 · BSYaozifen** | 保山地方扑克的四人在线对局游戏，支持好友开房和 AI 补位 | [开始游戏](https://bsyzf.duanap.cn) |
 | **角斗士棋 · Mosaic** | 一款支持 2～4 人的方块占地策略游戏，包含同屏对战和在线房间 | [开始游戏](https://djq.duanap.cn) |
 | **炸飞机 · Plane** | 一个 10×10 棋盘的坐标推理对战游戏。 | [开始游戏](https://plane.duanap.cn) |
+| **谁是卧底 · Maskword** | 同时提供多人手机线上联机和一台设备轮流操作的线下同屏玩法。 | [开始游戏](https://maskword.duanap.cn) |
 | **飞行棋 · FlyChess** | 经典飞行棋，支持多人竞速、组队对战与 AI 练习 | [开始游戏](https://fxq.duanap.cn) |
 
 ### ☁️ 云服务与 Web 应用
